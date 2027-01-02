@@ -1,9 +1,9 @@
 cask "anchorip-studio" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.3.4"
-  sha256 arm:   "679ef028f63f11e39ed9e9059a383774d05ee693151a6b31f20005ab3b850168",
-         intel: "5da2a0c7b6bfc695164c17ff6d92487a3f8f9d0331089c4a6c51b62f3ed0a984"
+  version "1.3.5"
+  sha256 arm:   "d2d6b3e4c0b385bef2e110780177b2a517b9be8c9c6c0ce882d897b0548c8beb",
+         intel: "e61b4551c78b4c831a1e820f85eb582a56e2a81a54a5bc4bc662ba2f50753a51"
 
   url "https://github.com/caseyjie-create/anchorip-studio/releases/download/v#{version}/AnchorIP-Studio_#{version}_#{arch}.dmg",
       verified: "github.com/caseyjie-create/anchorip-studio/"
